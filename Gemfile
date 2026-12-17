@@ -13,6 +13,6 @@ gem "rubocop-minitest", "~> 0.40"
 gem "steep", "~> 2.1"
 
 group :grpc, optional: true do
-  gem "google-protobuf", "~> 4.36"
+  gem "google-protobuf", "~> 4.37"
   gem "grpc", "~> 1.84"
 end
